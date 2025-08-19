@@ -3,8 +3,11 @@
 #created user 1 SHA_1 and SHA_2:
 
 [oracle@vbox ~]$ . oraenv
+
 ORACLE_SID = [oracle] ? prod
+
 The Oracle base has been set to /u01/app/oracle
+
 [oracle@vbox ~]$ sqlplus / as sysdba
 
 SQL*Plus: Release 19.0.0.0.0 - Production on Thu Aug 14 10:47:42 2025
@@ -15,6 +18,7 @@ Copyright (c) 1982, 2019, Oracle.  All rights reserved.
 Connected to an idle instance.
 
 SQL> startup
+
 ORACLE instance started.
 
 Total System Global Area 1107295376 bytes
@@ -25,8 +29,10 @@ Redo Buffers		    7880704 bytes
 Database mounted.
 Database opened.
 SQL> @?/rdbms/admin/utlsampl.sql
+
 Disconnected from Oracle Database 19c Enterprise Edition Release 19.0.0.0.0 - Production
 Version 19.3.0.0.0
+
 [oracle@vbox ~]$ sqlplus / as sysdba
 
 SQL*Plus: Release 19.0.0.0.0 - Production on Thu Aug 14 10:48:56 2025
