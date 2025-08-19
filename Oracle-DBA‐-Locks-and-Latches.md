@@ -48,6 +48,7 @@ Version 19.3.0.0.0
 SQL> select * from scott.emp
   2  ;
 
+
      EMPNO ENAME      JOB	       MGR HIREDATE	    SAL       COMM
 ---------- ---------- --------- ---------- --------- ---------- ----------
     DEPTNO
@@ -118,7 +119,9 @@ SQL> select * from scott.emp
 14 rows selected.
 
 SQL> set line 200 pages 200
+
 SQL> r
+
   1  select * from scott.emp
   2*
 
@@ -143,9 +146,11 @@ SQL> r
 
 SQL> create user sha_10 identified by sha
   2  ;
+
 create user sha_10 identified by sha
             *
 ERROR at line 1:
+
 ORA-01920: user name 'SHA_10' conflicts with another user or role name
 
 
@@ -162,8 +167,10 @@ SQL> grant select,update on scott.emp to sha_1;
 Grant succeeded.
 
 SQL> set line 200 pages 200
+
 SQL> select * from scott.emp
   2  ;
+
 
      EMPNO ENAME      JOB	       MGR HIREDATE	    SAL       COMM     DEPTNO
 ---------- ---------- --------- ---------- --------- ---------- ---------- ----------
@@ -185,7 +192,9 @@ SQL> select * from scott.emp
 14 rows selected.
 
 SQL> show user
+
 USER is "SYS"
+
 SQL> create user sha_2 identified by sha;
 
 User created.
@@ -307,13 +316,16 @@ SQL> desc v$session
  PLSQL_DEBUGGER_CONNECTED												    VARCHAR2(5)
 
 SQL> set line 200 pages 200
+
 SQL> r
+
   1  grant select,update on scott.emp to sha_2
   2*
 
 Grant succeeded.
 
 SQL> desc v$session
+
  Name														   Null?    Type
  ----------------------------------------------------------------------------------------------------------------- -------- ----------------------------------------------------------------------------
  SADDR															    RAW(8)
@@ -427,7 +439,9 @@ SQL> select SID,SERIAL#,USERNAME from v$session where username='SHA_1';
 	72	52796 SHA_1
 
 SQL> set line 100
+
 SQL> r
+
   1* select SID,SERIAL#,USERNAME from v$session where username='SHA_1'
 
        SID    SERIAL#
@@ -447,7 +461,9 @@ SQL> r
 	72	52796 SHA_1
 
 SQL> col username for a20
+
 SQL> r
+
   1* select SID,SERIAL#,USERNAME from v$session where username='SHA_1'
 
        SID    SERIAL# USERNAME
@@ -463,7 +479,9 @@ SQL> select SID,SERIAL#,USERNAME from v$session where username='SHA_2';
 # User 1 updated the name SMITH to SMITH1 but not commited/roll back:
 
 ORACLE_SID = [oracle] ? prod
+
 The Oracle base has been set to /u01/app/oracle
+
 [oracle@vbox ~]$ sqlplus sha_1/sha
 
 SQL*Plus: Release 19.0.0.0.0 - Production on Thu Aug 14 10:55:13 2025
@@ -473,13 +491,19 @@ Copyright (c) 1982, 2019, Oracle.  All rights reserved.
 
 
 Connected to:
+
 Oracle Database 19c Enterprise Edition Release 19.0.0.0.0 - Production
+
 Version 19.3.0.0.0
 
 SQL> show user
+
 USER is "SHA_1"
+
 SQL> set line 200 pages 200
+
 SQL> select* from scott.emp;
+
 
      EMPNO ENAME      JOB	       MGR HIREDATE	    SAL       COMM     DEPTNO
 ---------- ---------- --------- ---------- --------- ---------- ---------- ----------
@@ -507,8 +531,11 @@ SQL> update scott.emp set ename='SMITH1' where empno=7369;
 #User 2 updated the salary of SMITH but unable to do it as user 1 is not yet commited the query:
 
 [oracle@vbox ~]$ . oraenv
+
 ORACLE_SID = [oracle] ? prod
+
 The Oracle base has been set to /u01/app/oracle
+
 [oracle@vbox ~]$ sqlplus sha_2/sha
 
 SQL*Plus: Release 19.0.0.0.0 - Production on Thu Aug 14 11:03:46 2025
@@ -518,12 +545,16 @@ Copyright (c) 1982, 2019, Oracle.  All rights reserved.
 
 
 Connected to:
+
 Oracle Database 19c Enterprise Edition Release 19.0.0.0.0 - Production
 Version 19.3.0.0.0
 
 SQL> show user
+
 USER is "SHA_2"
+
 SQL> set line 200 pages 200
+
 SQL> select * from scott.emp;
 
      EMPNO ENAME      JOB	       MGR HIREDATE	    SAL       COMM     DEPTNO
@@ -576,6 +607,7 @@ SQL> commit
 USer 1: SQL> update scott.emp set ename='SMITH2' where empno=7369;
 
 1 row updated.
+
  Not commited
 
 User 2:
@@ -588,10 +620,15 @@ Script to identify the session id(sys user)
 
 
 SQL> col object_type for a20
+
 SQL> r
+
   1  select c.owner,c.object_name,c.object_type,
+
   2  b.sid,b.serial#,b.status,b.osuser,b.machine
+
   3  from v$locked_object a, v$session b ,dba_objects c
+
   4* where b.sid=a.session_id and a.object_id=c.object_id
 
 OWNER
@@ -610,11 +647,16 @@ EMP																 TABLE
 
 
 SQL> col object_name for a20
+
 SQL> r
   1  select c.owner,c.object_name,c.object_type,
+
   2  b.sid,b.serial#,b.status,b.osuser,b.machine
+
   3  from v$locked_object a, v$session b ,dba_objects c
+
   4* where b.sid=a.session_id and a.object_id=c.object_id
+
 
 OWNER																 OBJECT_NAME
 -------------------------------------------------------------------------------------------------------------------------------- --------------------
@@ -628,11 +670,17 @@ TABLE			     72      52796 INACTIVE oracle		 vbox
 
 
 SQL> set line 100
+
 SQL> r
+
   1  select c.owner,c.object_name,c.object_type,
+
   2  b.sid,b.serial#,b.status,b.osuser,b.machine
+
   3  from v$locked_object a, v$session b ,dba_objects c
+
   4* where b.sid=a.session_id and a.object_id=c.object_id
+
 
 OWNER
 ----------------------------------------------------------------------------------------------------
@@ -650,11 +698,18 @@ vbox
 
 
 SQL> col owner for a20
+
+
 SQL> r
+
   1  select c.owner,c.object_name,c.object_type,
+
   2  b.sid,b.serial#,b.status,b.osuser,b.machine
+
   3  from v$locked_object a, v$session b ,dba_objects c
+
   4* where b.sid=a.session_id and a.object_id=c.object_id
+
 
 OWNER		     OBJECT_NAME	  OBJECT_TYPE		      SID    SERIAL# STATUS
 -------------------- -------------------- -------------------- ---------- ---------- --------
@@ -668,13 +723,21 @@ oracle		     vbox
 
 
 SQL> set line for 200
+
 SP2-0268: linesize option not a valid number
+
 SQL> set line 200
+
 SQL> r
+
   1  select c.owner,c.object_name,c.object_type,
+
   2  b.sid,b.serial#,b.status,b.osuser,b.machine
+
   3  from v$locked_object a, v$session b ,dba_objects c
+
   4* where b.sid=a.session_id and a.object_id=c.object_id
+
 
 OWNER		     OBJECT_NAME	  OBJECT_TYPE		      SID    SERIAL# STATUS   OSUSER		   MACHINE
 -------------------- -------------------- -------------------- ---------- ---------- -------- -------------------- --------------------
@@ -736,7 +799,7 @@ SQL>
 
 
 
-
+==============================================================================================================================================================================================================================================================================================================
 
 
 
