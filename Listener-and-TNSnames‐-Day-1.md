@@ -163,11 +163,14 @@ after that put root password(oracle) and click on OK.
 
 1.Set the environment in the client machine with the available database(Pratibha1 -- Orcl(database))
 
-2. Then type command : sqlplus hr/oracle@oratns
+2. Then type command : sqlplus sys/oracle@oratns as sysdba
 
 3. To check the connectivity fire one command:
 
-select employee_id from employees where employee_id=101;
+select name,open_mode from v$database;
+
+<img width="959" height="502" alt="image" src="https://github.com/user-attachments/assets/64db1331-4d73-4f9c-9993-437fed9169e7" />
+
 
 
 
