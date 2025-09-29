@@ -137,6 +137,41 @@ B. When Listener is up:
 
 
 
+* Transfer File from source machine(Pratibha) to the client machine(Pratibha1):
+
+1. Command: SCP tnsnames.ora(filename) oracle(machine name)@192.168.1.102(IP address of the client machine):/u01/app/oracle/product/19.0.0/dbhome_1/network/admin/(dirctory path of client machine where to send the file)
+
+<img width="956" height="465" alt="image" src="https://github.com/user-attachments/assets/56bbf57c-320f-4158-be7e-e842bf280808" />
+
+2. If we want to check whether the tns is still working on client machine or not:
+
+Command(client Machine): tnsping oratns
+
+<img width="950" height="467" alt="image" src="https://github.com/user-attachments/assets/3683caec-a10d-4192-9573-7a0864c5e66f" />
+
+If there is some issue while running this command then use below command
+
+Command: systemctl stop firewalld
+
+after that put root password(oracle) and click on OK.
+
+<img width="958" height="467" alt="image" src="https://github.com/user-attachments/assets/d0ada71e-e8cd-4598-ba7d-96023be82621" />
+
+<img width="959" height="487" alt="image" src="https://github.com/user-attachments/assets/7d8da2c0-2022-4bb9-bff3-b1e94d2de83b" />
+
+* Connect Source Database with client machine.
+
+1.Set the environment in the client machine with the available database(Pratibha1 -- Orcl(database))
+
+2. Then type command : sqlplus hr/oracle@oratns
+
+3. To check the connectivity fire one command:
+
+select employee_id from employees where employee_id=101;
+
+
+
+
 
 
 
