@@ -120,6 +120,59 @@ E. To create big file tablespace:
 
 <img width="940" height="327" alt="image" src="https://github.com/user-attachments/assets/6d69bbb5-49e4-40c8-9d55-3a88806521a3" />
 
+* What is the reason to online and offline the tablespace?
+
+In industry, there are multiple applications are running at the same time. If any data file is corrupted that time we can not shutdown the whole database to restore the corrupted data file. If we shut down the whole database to restore a single data file then entire transaction will be stucked. So, in that case we will offline the tablespace, restore the data file from backup and make it online. So, in that time period, whoever users are there under that particular tablespace are restricted for the transactions.
+
+* To find out the size of database:
+
+<img width="526" height="143" alt="image" src="https://github.com/user-attachments/assets/f2fd2b79-3281-4624-8ea0-f988a34eadfc" />
+
+* To see the temp tablespace :
+
+<img width="483" height="119" alt="image" src="https://github.com/user-attachments/assets/80f8831c-f089-485e-8768-20f20d50a833" />
+
+* ASM(Automatic Storage Management):
+
+By looking at the hierarchy of a database under OS data blocks we have oracle Database. Suppose, Os data blocks are corrupted then Oracle Data blocks will not work , the entire system will not work. So, here oracle decided to have separate hard drive (it might be physical hard drive or a cloud drive) for the storage. So , in future, if OS data blocks will corrupt then oracle data blocks can access the data through separate drive and automatically get switched to it is called ASM. So, there will be no dependency on OS data blocks.
+
+<img width="665" height="376" alt="image" src="https://github.com/user-attachments/assets/661811ab-6405-43ea-85ae-f54b7e1cd829" />
+
+<img width="470" height="332" alt="image" src="https://github.com/user-attachments/assets/1d4473e3-8357-46cf-9d80-7caa8499ed74" />
+
+<img width="557" height="382" alt="image" src="https://github.com/user-attachments/assets/de567aeb-124d-4ae2-bd9e-5df7edd56eaa" />
+
+<img width="466" height="176" alt="image" src="https://github.com/user-attachments/assets/8760806d-a2f3-4035-8a09-ecb66de66f82" />
+
+Here, we get the total remaining datafiles are 8 because, we were having 2 dev datafiles in the database.
+
+#While recreating the dev tablespace , got below errors:
+
+<img width="669" height="263" alt="image" src="https://github.com/user-attachments/assets/a5fe1cad-893d-4056-8f1a-0cbc78d46a9c" />
+
+When we get above errors then we have to check whether the give path or dirctory is existing or not and it is having access permission or not.
+
+if above path or directory does not exists then create a directory, change the ownership and give the permission.
+
+after doing above steps you can create a tablespace.
+
+<img width="549" height="177" alt="image" src="https://github.com/user-attachments/assets/adee45a0-538c-4a1d-a721-1cec9169ab67" />
+
+<img width="610" height="55" alt="image" src="https://github.com/user-attachments/assets/e57938fd-e371-41e3-8504-df59d0a155a4" />
+
+# Rename the tablespace:
+
+<img width="587" height="341" alt="image" src="https://github.com/user-attachments/assets/db9dd00f-e95a-4045-adf1-cbbea8647c00" />
+
+<img width="461" height="325" alt="image" src="https://github.com/user-attachments/assets/4def11f4-e319-4efc-a6c9-a3bbe7f59e9a" />
+
+
+
+
+
+
+
+
 
 
 
