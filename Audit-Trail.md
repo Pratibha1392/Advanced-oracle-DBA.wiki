@@ -179,7 +179,7 @@ The bind value used → e.g., :B1 = 105
 
 <img width="594" height="77" alt="image" src="https://github.com/user-attachments/assets/a82db629-cbec-46d3-adfe-f394b0e89533" />
 
-3.
+3. Standard Auditing:
 
 <img width="650" height="281" alt="image" src="https://github.com/user-attachments/assets/7383ebaa-723b-4d48-afef-dc7f601a30af" />
 
@@ -213,6 +213,79 @@ Terminal 1:
 Terminal 3: 
 
 <img width="688" height="317" alt="image" src="https://github.com/user-attachments/assets/70b0a501-dfd7-44db-83ed-b1eb35e42f97" />
+
+
+<img width="725" height="317" alt="image" src="https://github.com/user-attachments/assets/08ce7670-3ecc-4d73-bea1-6cd859605df7" />
+
+
+Terminal 1:
+
+<img width="834" height="310" alt="image" src="https://github.com/user-attachments/assets/f011c9df-7c77-4cd4-a088-96b4e407fa4a" />
+
+
+<img width="868" height="346" alt="image" src="https://github.com/user-attachments/assets/19d69ce7-715a-49da-b079-ec44f4fe85eb" />
+
+
+
+
+Terminal 1:
+
+<img width="448" height="162" alt="image" src="https://github.com/user-attachments/assets/3449305d-42b6-4a3c-ad3b-c203952d79ad" />
+
+Terminal 3:
+
+<img width="651" height="316" alt="image" src="https://github.com/user-attachments/assets/09011989-ae45-4447-863b-77b6af78c6e3" />
+
+<img width="746" height="344" alt="image" src="https://github.com/user-attachments/assets/2f71fe5e-b1a0-487c-8dfc-429f948317c1" />
+
+
+Terminal 1:
+
+<img width="757" height="130" alt="image" src="https://github.com/user-attachments/assets/73567e0a-d10b-4c46-b9e7-267823c4387c" />
+
+
+4. Value Based auditing:
+
+Terminal 1:
+
+<img width="508" height="145" alt="image" src="https://github.com/user-attachments/assets/1397df0d-c843-403e-953c-9f67f7cb7642" />
+
+Terminal 3:
+
+<img width="703" height="310" alt="image" src="https://github.com/user-attachments/assets/314bb0fe-fc25-4316-a595-1336b76101ea" />
+
+<img width="467" height="92" alt="image" src="https://github.com/user-attachments/assets/e9e9dfe0-e628-4674-b3eb-71d0e9af4355" />
+
+Terminal 1:
+
+<img width="257" height="52" alt="image" src="https://github.com/user-attachments/assets/e1ad14cf-d56a-412a-90b6-cb3fa2989e94" />
+
+<img width="665" height="344" alt="image" src="https://github.com/user-attachments/assets/ed6f9b33-f69d-4c5f-95a3-44cbed9b769e" />
+
+5. Fine-Grained auditing:
+
+Terminal 1(Sys user)
+
+<img width="472" height="198" alt="image" src="https://github.com/user-attachments/assets/ee749e91-081b-4984-a2f6-2456f913f9a3" />
+
+Terminal 3:
+
+<img width="349" height="122" alt="image" src="https://github.com/user-attachments/assets/e524f748-9d2a-4ca1-896a-dba1cc94a2f4" />
+
+<img width="698" height="289" alt="image" src="https://github.com/user-attachments/assets/f688a42f-9fcc-4922-a3cc-7dfd5a19443e" />
+
+<img width="670" height="243" alt="image" src="https://github.com/user-attachments/assets/b1276e24-ef79-4812-8602-0fba7407e683" />
+
+
+
+Terminal 1:
+
+<img width="294" height="130" alt="image" src="https://github.com/user-attachments/assets/25454329-343c-4f52-aec8-c28fad958b21" />
+
+Terminal 3:
+
+<img width="652" height="103" alt="image" src="https://github.com/user-attachments/assets/128d5168-ba63-4fb0-98af-d890397600e6" />
+
 
 
 
