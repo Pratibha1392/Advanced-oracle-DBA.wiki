@@ -74,7 +74,7 @@ Instance recovery not required.
 
 Fast and safe — ideal for daily maintenance or backups.
 
-4. SHUTDOWN ABORT
+**4. SHUTDOWN ABORT**
 
 Forceful shutdown — immediately terminates all sessions and background processes.
 
