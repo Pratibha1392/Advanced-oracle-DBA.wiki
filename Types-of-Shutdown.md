@@ -94,3 +94,15 @@ Fastest but not graceful.
 Use only in emergencies (e.g., database hang, unresponsive instance).
 
 ![WhatsApp Image 2025-10-31 at 16 44 01](https://github.com/user-attachments/assets/33cf7034-6388-4759-8d12-3c4e6a96bc47)
+
+If we want to shut the database then follow below steps : 
+
+**> alter system switch logfile;**
+
+**> alter system checkpoint;**
+
+**> shutdown immediate;**
+
+**Practical**
+
+
