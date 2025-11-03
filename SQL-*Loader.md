@@ -1,6 +1,19 @@
-SQL*Loader is an Oracle utility/ application (like dbca, netmgr, rman, expdp, impdp, adrci )used to load data from external files (like CSV, text, or fixed-width files) into Oracle database tables quickly and efficiently.
+SQL*Loader is an Oracle utility/ application (like dbca, netmgr, rman, expdp, impdp, adrci )used to load data from external files (like CSV, text, or 
+
+fixed-width files) into Oracle database tables quickly and efficiently.
 
 It is especially useful for bulk data loading (millions of rows) from flat files into Oracle tables.
+
+🔹 Key Components
+
+1. Control File (.ctl): Defines how the data should be read and inserted — includes the file path, field separators, target table, column mappings etc.
+
+2. Data File: The actual input file containing data (CSV, text, etc.).
+3. Log File: Records detailed information about the load — total records, successful loads, rejected records, etc.
+4. Bad File: Contains records that failed due to format or conversion errors.(mismatch data)
+5. Discard File: Contains records that didn’t meet specific WHEN conditions in the control file.
+
+**Practical:** 
 
 1. Prepare one Excel:
 
