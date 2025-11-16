@@ -99,6 +99,31 @@ To check common files in cdb and pdb (we are already logged in into CDB):
 
 **2. Logical Backup:**
 
+<img width="330" height="44" alt="image" src="https://github.com/user-attachments/assets/3fa359f5-2658-4396-af31-04a6039bd722" />
+
+<img width="452" height="290" alt="image" src="https://github.com/user-attachments/assets/93331f50-6f36-45f0-b802-a791a0b2b59a" />
+
+<img width="608" height="367" alt="image" src="https://github.com/user-attachments/assets/b31521ad-d7b7-4789-9f25-c9afabf093c1" />
+
+<img width="868" height="371" alt="image" src="https://github.com/user-attachments/assets/93c29e8c-67a2-4c12-b25d-2f957e5047c1" />
+
+<img width="677" height="368" alt="image" src="https://github.com/user-attachments/assets/f7b9ef55-e3c3-41b1-af08-964a1dd844b4" />
+
+<img width="759" height="365" alt="image" src="https://github.com/user-attachments/assets/2cc0a5fb-21a2-41ef-98c5-2b341039d7a5" />
+
+<img width="950" height="365" alt="image" src="https://github.com/user-attachments/assets/e7e24f3e-65a6-4ffb-9deb-1b033d1cbf90" />
+
+
+**Close the PDB**
+
+<img width="619" height="223" alt="image" src="https://github.com/user-attachments/assets/fb441c7d-77bd-4ad9-82d2-5d4d1250d2d6" />
+
+<img width="625" height="179" alt="image" src="https://github.com/user-attachments/assets/d9d320ec-0c32-4566-b1ff-f714f765ccf9" />
+
+<img width="527" height="200" alt="image" src="https://github.com/user-attachments/assets/a4c19cce-94da-4150-9d72-ebb26a458f43" />
+
+
+
 
 
 
