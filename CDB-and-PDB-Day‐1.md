@@ -1,3 +1,164 @@
+**1. CDB – Container Database**
+
+CDB (Container Database) is the main (root) database that holds the metadata, system data, and control information for all pluggable databases (PDBs).
+
+It contains Oracle system files and common users that can access all PDBs.
+
+Components inside a CDB:
+
+Root container (CDB$ROOT):
+
+Stores Oracle metadata (data dictionary, system users, system schemas like SYS, SYSTEM).
+
+Contains: system, sysaux, undo, temp, users information.
+
+You cannot store user data here.
+
+Seed container (PDB$SEED):
+
+A template PDB used to create new PDBs quickly.
+
+User-created PDBs:
+
+These are the actual user databases that store application data.
+
+Contains: system,sysaux,undo and temp files. Always in a read only mode
+
+*** 2. PDB – Pluggable Database**
+
+A PDB (Pluggable Database) is a self-contained user database that can plug into or unplug from a CDB.
+
+It contains its own schemas, tables, indexes, and application data — just like a non-CDB in older versions.
+
+Think of it as a portable database that can be easily moved between CDBs.
+
+Pdbs are always in a  mount mode.
+
+*** Architecture Summary**
+Component	Description	Contains
+
+CDB (Container Database): The main Oracle database instance: Root container (CDB$ROOT), PDB$SEED, user PDBs
+
+CDB$ROOT: System-level container: Oracle metadata, system users
+
+PDB$SEED: Template database: Used to clone new PDBs
+
+PDB (Pluggable Database): User/application database: User schemas, tables, data
+
+***Example:**
+
+-- Show all containers
+
+SHOW CON_NAME;
+
+-- List all PDBs
+
+SHOW PDBS;
+
+-- Switch to a specific PDB
+
+ALTER SESSION SET CONTAINER = mypdb1;
+
+* Analogy:
+
+Imagine:
+
+CDB = A large apartment building
+
+PDBs = Individual flats (each one independent with its own furniture and residents)
+
+CDB$ROOT = The main management office (handles electricity, water, and maintenance)
+
+PDB$SEED = A model flat used to build new flats quickly
+
+*** Advantages**
+
+1. Easier database consolidation
+
+2. Fast cloning and provisioning
+
+3. Simplified patching and upgrading (done at CDB level)
+
+4. Resource isolation between PDBs
+
+5. Easy migration and backup of individual PDBs
+
+
+**Common information in CDB and PDB is :**
+
+1. spfile
+
+2. control file
+
+3. SGA
+
+4. BG processes
+
+5. Alert log
+
+6. Redolog
+
+
+**What is Metadata and Userdata**:
+
+User data is the actual data stored by the end users or applications in the database.
+
+It’s the information that you or your organization work with daily.
+
+* Examples:
+
+Example	Description
+
+Employee records: Names, salaries, departments
+
+Customer information: Customer ID, phone number, address
+
+Sales data: Product, price, quantity, invoice number
+
+Student data: Roll number, marks, courses
+
+Stored in:
+
+Tables (like EMP, DEPT, CUSTOMER, etc.)
+
+Belongs to users or schemas (like HR, SCOTT, etc.)
+
+
+2. What is Metadata?
+
+* Metadata means data about data — it describes the structure and organization of the user data.
+
+In simple words:
+
+Metadata tells the database what kind of data is stored, where it’s stored, and how it’s related.
+
+🔹 Examples:
+
+Table definitions: Column names, data types, constraints
+
+Indexes	: Which columns are indexed
+
+Views: SQL queries that combine data from tables
+
+Privileges: Which users can access which tables
+
+Storage info: File names, block sizes, tablespaces
+
+Data dictionary	All metadata stored in system tables (like USER_TABLES, USER_OBJECTS)
+
+Stored in:
+
+Data dictionary views such as DBA_TABLES, DBA_USERS, ALL_OBJECTS
+
+* Example Metadata Query:
+
+SELECT table_name, tablespace_name FROM user_tables;
+
+
+This doesn’t show the data inside the tables — it shows information about the tables (metadata).
+
+**Practical CDB and PDB**
+
 
 <img width="630" height="467" alt="image" src="https://github.com/user-attachments/assets/a496df51-d28a-4d6d-b6b0-a4d24b14e28d" />
 
