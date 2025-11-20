@@ -54,7 +54,10 @@ with ASM format:
 
    1. Automatically manages storage : No need to manually create directories or manage file sizes.
 
-   2. Automatic Mirroring : 
+   2. Automatic Mirroring 
+[ASM-Introduction.pdf](https://github.com/user-attachments/files/23659131/ASM-Introduction.pdf)
+[ASM  and Grid Installation.docx](https://github.com/user-attachments/files/23659132/ASM.and.Grid.Installation.docx)
+: 
 
 Automatic Mirroring = ASM keeps multiple copies of your data across different disks, so that your database never goes down even if a disk fails.
 
