@@ -123,6 +123,7 @@ Copy on Disk3
 
 Total storage used = 30GB.
 
+
    3. Automatic striping: ASM spreads data evenly across all disks to improve performance.
 
 ASM breaks data into small chunks ("extents") and distributes:
@@ -130,3 +131,4 @@ ASM breaks data into small chunks ("extents") and distributes:
    4. Easy disk addition and Removal(Online):
    
    5. Best for RAC : Sharing storage becomes easier.
+
