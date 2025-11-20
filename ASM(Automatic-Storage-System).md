@@ -1,4 +1,4 @@
-*** ASM (Automatic Storage Management)**
+**ASM (Automatic Storage Management)**
 
 ASM is Oracle’s storage management layer that manages all database files (datafiles, redo logs, control files, temp files) automatically.
 
