@@ -76,6 +76,9 @@ When Multitenant DB uses ASM:
 
 <img width="405" height="308" alt="image" src="https://github.com/user-attachments/assets/0b8224e2-3d84-4e62-a033-423e379b9bb1" />
 
+
+Here , given name cdb1 and PDB as cdbpdb1(unable to take proper screen shot):
+
 <img width="398" height="305" alt="image" src="https://github.com/user-attachments/assets/4f16e96a-cc3c-4853-8121-0120387c5db8" />
 
 <img width="400" height="302" alt="image" src="https://github.com/user-attachments/assets/5b894634-580e-483a-91de-318febf65483" />
@@ -100,6 +103,11 @@ When Multitenant DB uses ASM:
 
 **After Creation verify Multitenent:**
 
+<img width="698" height="390" alt="image" src="https://github.com/user-attachments/assets/198ee7ed-576f-4903-968c-581840322464" />
+
+<img width="638" height="284" alt="image" src="https://github.com/user-attachments/assets/09996454-8111-414f-84b9-33dcc647c10d" />
+
+<img width="644" height="110" alt="image" src="https://github.com/user-attachments/assets/8d85b279-66b5-4333-9ef0-bf39acb18bf2" />
 
 
 
