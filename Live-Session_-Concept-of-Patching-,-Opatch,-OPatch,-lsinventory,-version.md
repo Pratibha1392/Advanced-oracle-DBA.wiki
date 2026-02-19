@@ -90,20 +90,22 @@ This command shows the list of inventory like when the last patch is applied, ho
 <img width="940" height="692" alt="image" src="https://github.com/user-attachments/assets/7096c86a-374f-4dcf-8f7e-01ea32be0e36" />
 
 
+## Interview Questions:
 
+### 1. How can you check patch applied at DB from sql and os?
 
+OS : ./opatch lsinventory
 
+sql : dba_registry_sqlpatch : with this we can check whether patch is applied at db layer or not.
 
+The patch is applied on database or registry with the help of datapatch verbose.
 
+## `./datapatch -verbose`
 
+## 2. What are the issues you faced while patching?
 
+* Patch applied when database is up. So, down the database and restructured the patch.
 
+* Make invalid objects valid
 
-
-
-
-
-
-
-  
-> > 
+* System space is full. So, prerequisites failed. So, we increase the space.
