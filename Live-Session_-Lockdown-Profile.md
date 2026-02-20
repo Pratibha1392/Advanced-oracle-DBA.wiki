@@ -1,4 +1,4 @@
-# Lock Down Profile: In Multitenant database, we have lockdown profile whereas in standalone database we have normal profile with view dba_profiles.
+### # Lock Down Profile: In Multitenant database, we have lockdown profile whereas in standalone database we have normal profile with view dba_profiles.
 
 <img width="958" height="220" alt="image" src="https://github.com/user-attachments/assets/300560b2-66e4-40cb-8913-ea07f8e8bbaa" />
 
