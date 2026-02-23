@@ -28,7 +28,7 @@
 
 4.	mkdir -p /u02/oradata/ Galaxy /tempfile
 
-5.	mkdir -p /u01/app/oracle/admin/ZOHO/adump
+5.	mkdir -p /u01/app/oracle/admin/Galaxy/adump
 
 <img width="940" height="157" alt="image" src="https://github.com/user-attachments/assets/b5ee1aba-ec08-4351-bdcb-90f99856188f" />
 
