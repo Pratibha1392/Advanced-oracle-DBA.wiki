@@ -48,7 +48,27 @@
 
 <img width="940" height="28" alt="image" src="https://github.com/user-attachments/assets/7b3d5f63-8579-4d5a-a0b4-555ffe74d2e2" />
 
-*** Step 4 : Create database script: **
+*** Step 4 : Create Parameter File:**
+
+[oracle@localhost dbs]$ cat initGalaxy.ora
+db_name='Galaxy'
+memory_target=1G
+processes = 150
+audit_file_dest='/u02/app/oracle/admin/Galaxy/adump' 
+audit_trail ='db'
+db_block_size=8192
+db_domain='Galaxy'
+db_recovery_file_dest='/u02/app/oracle/fast_recovery_area'
+db_recovery_file_dest_size=4G
+diagnostic_dest='/u02/app/oracle'
+dispatchers='(PROTOCOL=TCP) (SERVICE=ORCLXDB)'
+open_cursors=300
+remote_login_passwordfile='EXCLUSIVE'
+undo_tablespace='UNDOTBS1'
+control_files='/u02/app/oracle/oradata/ZOHO/control01.ctl','/u02/app/oracle/fast_recovery_area/ZOHO/control02.ctl'
+compatible ='19.0.0'
+
+*** Step 5 : Create database script: **
 
 CREATE DATABASE Galaxy
 
@@ -100,7 +120,7 @@ TEMPFILE '/u02/oradata/Galaxy/tempfile/temp01.dbf' SIZE 500M AUTOEXTEND ON;
 
 <img width="940" height="326" alt="image" src="https://github.com/user-attachments/assets/8f65c054-6bd9-47b6-81eb-1475b6ef6e13" />
 
-*** Step 5: Start Instance in NOMOUNT**
+*** Step 6: Start Instance in NOMOUNT**
 
 <img width="940" height="406" alt="image" src="https://github.com/user-attachments/assets/3a940fa7-4b0d-4c6e-be9f-20c0a0c57fb6" />
 
@@ -122,19 +142,19 @@ TEMPFILE '/u02/oradata/Galaxy/tempfile/temp01.dbf' SIZE 500M AUTOEXTEND ON;
 
 <img width="940" height="449" alt="image" src="https://github.com/user-attachments/assets/1ce42169-83be-45f2-9214-ebeef04eea30" />
 
-*** Step 6: Create SPFile from pfile**
+*** Step 7: Create SPFile from pfile**
 
 <img width="873" height="107" alt="image" src="https://github.com/user-attachments/assets/92e2d60c-4ab4-4b96-8997-8df5bdd757c6" />
 
-*** Step 7 : Shutdown the database**
+*** Step 8 : Shutdown the database**
 
 <img width="751" height="125" alt="image" src="https://github.com/user-attachments/assets/756d4e37-f6c3-468e-b4e2-d268cfa8a182" />
 
-**Step 8: Enable ARCHIVELOG Mode:**
+**Step 9: Enable ARCHIVELOG Mode:**
 
 <img width="940" height="421" alt="image" src="https://github.com/user-attachments/assets/b160b2f9-26ef-41f1-bb4b-c62910e7f48b" />
 
-**Step 9: Verify Database:**
+**Step 10: Verify Database:**
 
 <img width="940" height="487" alt="image" src="https://github.com/user-attachments/assets/5b832902-786b-4f51-b3c2-eb9010974417" />
 
