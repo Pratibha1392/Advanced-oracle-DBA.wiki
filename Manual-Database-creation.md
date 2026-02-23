@@ -51,21 +51,37 @@
 *** Step 4 : Create Parameter File:**
 
 [oracle@localhost dbs]$ cat initGalaxy.ora
+
 db_name='Galaxy'
+
 memory_target=1G
+
 processes = 150
+
 audit_file_dest='/u02/app/oracle/admin/Galaxy/adump' 
+
 audit_trail ='db'
+
 db_block_size=8192
+
 db_domain='Galaxy'
+
 db_recovery_file_dest='/u02/app/oracle/fast_recovery_area'
+
 db_recovery_file_dest_size=4G
+
 diagnostic_dest='/u02/app/oracle'
+
 dispatchers='(PROTOCOL=TCP) (SERVICE=ORCLXDB)'
+
 open_cursors=300
+
 remote_login_passwordfile='EXCLUSIVE'
+
 undo_tablespace='UNDOTBS1'
+
 control_files='/u02/app/oracle/oradata/ZOHO/control01.ctl','/u02/app/oracle/fast_recovery_area/ZOHO/control02.ctl'
+
 compatible ='19.0.0'
 
 *** Step 5 : Create database script: **
@@ -165,22 +181,38 @@ Interview Questions:
 2.What is the use of catalog.sql and catproc.sql
 
 catalog.sql  it creates data dictionary views.
+
 Examples:
+
 •	DBA_TABLES
+
 •	DBA_USERS
+
 •	USER_OBJECTS
+
 •	ALL_INDEXES
+
 •	V$ views synonyms
+
 •	Public synonyms
+
 catproc.sql  It creates PL/SQL packages and procedures.
+
 Examples:
 •	DBMS_STATS
+
 •	DBMS_OUTPUT
+
 •	UTL_FILE
+
 •	DBMS_JOB
+
 •	DBMS_SCHEDULER
+
 •	DBMS_METADATA
+
 •	STANDARD package
+
 DBMS packages are built-in PL/SQL packages provided by Oracle to perform administrative and system tasks
 
 
