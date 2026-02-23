@@ -114,6 +114,12 @@ TEMPFILE '/u02/oradata/Galaxy/tempfile/temp01.dbf' SIZE 500M AUTOEXTEND ON;
 
 **`@?/rdbms/admin/catproc.sql`**
 
+**`@?/rdbms/admin/utlrp.sql`**
+
+**Now, at last running optional script, for that we must be in SYSTEM user**.
+
+**`@?/sqlplus/admin/pupbld.sql`**
+
 <img width="940" height="449" alt="image" src="https://github.com/user-attachments/assets/1ce42169-83be-45f2-9214-ebeef04eea30" />
 
 *** Step 6: Create SPFile from pfile**
