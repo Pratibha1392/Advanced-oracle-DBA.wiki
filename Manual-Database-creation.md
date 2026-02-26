@@ -42,7 +42,7 @@
 
 <img width="738" height="42" alt="image" src="https://github.com/user-attachments/assets/7f864a1a-d305-450a-ae4a-cf8256b7e894" />
 
-**•	Step 3: Create Password File:**
+## •Step 3: Create Password File:
 
 **`orapwd file=$ORACLE_HOME/dbs/orapwGalaxy password=SetFire@19c entries=10`**
 
