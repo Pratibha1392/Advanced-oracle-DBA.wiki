@@ -48,7 +48,9 @@ Used when:
 
 **2. Database level Flashback( flashback database) :** 
 
-Flashback Database allows you to rewind the entire database (not just a table) to a previous point in time or SCN (System Change Number) — without restoring backups.
+Flashback Database allows you to rewind the entire database (not just a table) to a previous point in time or SCN (System Change Number) — without 
+
+restoring backups.
 
 It’s like a time machine for your whole database
 
@@ -91,7 +93,9 @@ ALTER DATABASE OPEN;
 
 Flashback Transaction allows you to undo a specific transaction (or a set of transactions) without affecting other transactions in the database.
 
-In simple words — If a particular transaction made a mistake (for example, deleted or updated wrong data), you can roll back only that transaction, not the whole table or database.
+In simple words — If a particular transaction made a mistake (for example, deleted or updated wrong data), you can roll back only that transaction, not 
+
+the whole table or database.
 
 Purpose:
 
@@ -126,11 +130,15 @@ File type written : .flb (Flashback log files)
 1. Table Level Flashback(Flashback Table)
 
 [oracle@localhost ~]$ . oraenv
+
 ORACLE_SID = [oracle] ? prod
+
 The Oracle base has been set to /u01/app/oracle
+
 [oracle@localhost ~]$ sqlplus / as sysdba
 
 SQL*Plus: Release 19.0.0.0.0 - Production on Mon Oct 27 22:17:14 2025
+
 Version 19.3.0.0.0
 
 Copyright (c) 1982, 2019, Oracle.  All rights reserved.
@@ -143,21 +151,35 @@ SQL> startup
 ^ZORACLE instance started.
 
 Total System Global Area 1107295376 bytes
+
 Fixed Size		    8895632 bytes
+
 Variable Size		  872415232 bytes
+
 Database Buffers	  218103808 bytes
+
 Redo Buffers		    7880704 bytes
+
 Database mounted.
+
 Database opened.
+
 SQL> desc v$database;
+
  Name					   Null?    Type
  ----------------------------------------- -------- ----------------------------
  DBID						    NUMBER
+
  NAME						    VARCHAR2(9)
+
  CREATED					    DATE
+
  RESETLOGS_CHANGE#				    NUMBER
+
  RESETLOGS_TIME 				    DATE
+
  PRIOR_RESETLOGS_CHANGE#			    NUMBER
+
  PRIOR_RESETLOGS_TIME				    DATE
  LOG_MODE					    VARCHAR2(12)
  CHECKPOINT_CHANGE#				    NUMBER
@@ -261,9 +283,12 @@ NAME	  FLASHBACK_ON
 PROD	  YES
 
 SQL> conn scott/tiger
+
 Connected.
+
 SQL> 
 SQL> set line 200 pages 200
+
 SQL> select * from tab;
 
 TNAME																 TABTYPE	CLUSTERID
@@ -296,16 +321,22 @@ ORA-00942: table or view does not exist
 
 
 SQL> desc t1;
+
 ERROR:
 ORA-04043: object t1 does not exist
 
 
 SQL> show recyclebin;
+
 ORIGINAL NAME	 RECYCLEBIN NAME		OBJECT TYPE  DROP TIME
+
 ---------------- ------------------------------ ------------ -------------------
 T1		 BIN$Qie8PHETVjjgZQAAAAAAAQ==$0 TABLE	     2025-10-27:22:23:14
+
 SQL> 
+
 SQL> 
+
 SQL> flashback table "BIN$Qie8PHETVjjgZQAAAAAAAQ==$0" to before drop;
 
 Flashback complete.
@@ -321,6 +352,7 @@ SQL> select * from t1;
 	 5 E		    4000
 
 SQL> show user;
+
 USER is "SCOTT"
 
 
@@ -331,9 +363,13 @@ USER is "SCOTT"
 2. Database Level Flashback( Database Flashback):
 
 SQL> conn / as sysdba
+
 Connected.
+
 SQL> show user;
+
 USER is "SYS"
+
 SQL> select current_scn from v$database;
 
 CURRENT_SCN
@@ -361,12 +397,17 @@ SQL> select count(*) from dba_users;
 	48
 
 SQL> shut immediate;
+
 Database closed.
+
 Database dismounted.
+
 ORACLE instance shut down.
+
 SQL> 
 SQL> 
 SQL> startup mount;
+
 ORACLE instance started.
 
 Total System Global Area 1107295376 bytes
@@ -378,6 +419,7 @@ Database mounted.
 SQL> 
 SQL> 
 SQL> desc v$restore_point;
+
  Name														   Null?    Type
  ----------------------------------------------------------------------------------------------------------------- -------- ----------------------------------------------------------------------------
  SCN															    NUMBER
@@ -397,6 +439,7 @@ SQL> desc v$restore_point;
 SQL> 
 SQL> 
 SQL> col name for a50
+
 SQL> select name,scn from v$restore_point;
 
 NAME							  SCN
@@ -410,6 +453,7 @@ Flashback complete.
 SQL>  
 SQL> 
 SQL> alter database open reset logs;
+
 alter database open reset logs
                     *
 ERROR at line 1:
