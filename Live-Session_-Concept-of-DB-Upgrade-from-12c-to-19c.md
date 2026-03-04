@@ -90,15 +90,7 @@ If 12c support ends in 2026, then before 2026 we must move to 19c.
 
 ### Difference Between upgradation and Migration:
 
-           ### Upgradation                                           Migration
-
-### 1.  OS (7.1 Linux)  ----> Same        ----->                 1. Linux 7.1 ----> ubunth / Redhat 9.5 
-
-### 2.  DB(12C--> /u01) ----> /u01 19c    ----->                 2. Oracle 19C----> postgreeSQL
-
-### 3.  storage(HDD/SDD)----> same        ----->                 3. Storage  ----> advanced SDD
-
-### 4.  Server(server 1)----> same        ----->                 4. Server 1 ----> Server 2
+<img width="590" height="185" alt="image" src="https://github.com/user-attachments/assets/958d7d4e-de99-4069-b71b-fae9301e6e2d" />
 
 ### So, We can say that upgradation happens on homogeneous platform and migration happens on heterogeneous platform.
 
