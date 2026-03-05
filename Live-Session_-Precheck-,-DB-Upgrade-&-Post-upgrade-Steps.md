@@ -70,9 +70,11 @@ I will use Auto Upgrade (recommended by Oracle).
 
 7. Purge the Recycle bin:
 
-We are having production database and if there are multiple deletions happen then deletion of table with data is stored in recycle bin. If there are objects present in the recycle bin at the time of upgradation then upgradation will fail as everything is upgraded from 12c to 19c, only recycle bin will not be upgraded and if objects are present in the recycle bin then these are 12c objects. 
+In a production database, when objects such as tables are dropped, they are not immediately removed from the database. Instead, they are moved to the recycle bin, where they remain until they are either restored or permanently deleted.
 
-And it is recommended to twice the purge recyclebin.
+During a database upgrade from Oracle 12c to Oracle 19c, Oracle upgrades all valid database objects. However, objects present in the recycle bin are not included in the upgrade process. If any dropped objects from the earlier version (12c) remain in the recycle bin, they may cause issues or inconsistencies during the upgrade.
+
+Therefore, it is recommended to purge the recycle bin before starting the upgrade process to ensure that no obsolete objects remain. As a best practice, DBAs often execute the PURGE DBA_RECYCLEBIN command twice to confirm that the recycle bin is completely cleared before proceeding with the upgrade.
 
 `**purge dba_recyclebin;**`
 
@@ -106,7 +108,7 @@ b. check the auto upgrade utility
 
 <img width="470" height="41" alt="image" src="https://github.com/user-attachments/assets/7b0bff0d-a101-432a-a66c-4bdb62f3e114" />
 
-Here, we can see output is not showing. So, in upgardation(12C to 19c), autoupgrade utility is present in 19c software only. i.e. /u01 directory.
+Here, we can see ,output is not showing. So, in upgradation (12C to 19c), auto upgrade utility is present in 19c software only. i.e. /u01 directory.
 
 `**find /u01 -name autoupgr*.jar**`-- jar files only be run with the java script.
 
@@ -124,7 +126,7 @@ first check whether the sample config file is created or not.
 
 <img width="557" height="69" alt="image" src="https://github.com/user-attachments/assets/7dbf5dac-0fa3-4474-a496-dfb660e08d7c" />
 
-Now if we want to change the naming convention of this file (better to understand which database's configuration file this is.)
+Change the naming convention: To make it easier to identify which database the configuration file belongs to, we can change the file name according to a proper naming convention.
 
 <img width="534" height="95" alt="image" src="https://github.com/user-attachments/assets/50cf91f5-fac6-487f-b47e-2e62f6d8b536" />
 
