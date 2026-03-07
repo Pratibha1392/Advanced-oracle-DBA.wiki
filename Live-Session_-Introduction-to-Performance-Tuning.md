@@ -1,5 +1,25 @@
 ### Performance Tuning: Performance Tuning in Oracle means improving the speed and efficiency of database operations so that queries, transactions, and applications run faster and use system resources efficiently.
 
+Performance Tuning is a Collaborative Activity
+
+Performance tuning is not only the responsibility of a DBA. It usually involves multiple teams working together.
+
+### Teams involved in performance tuning include:
+
+1.Database Administrators (DBAs)
+
+2.System Administrators
+
+3.Storage Administrators
+
+4.Network Administrators
+
+5.Application Architects
+
+6.Application Developers
+
+For example, if a query is slow due to disk read delays, the issue may involve the storage team, while inefficient SQL queries may require changes from the application team.
+
 ### What DBA Tunes:
 
 ### 1. Server : CPU/memory/IO/swap/disk/network
