@@ -1,3 +1,142 @@
+### Logical Backup: backup of data in the form of SQL/statements, not actual datafiles.
+
+### How it Works
+
+Data is extracted from database objects
+
+Stored as:
+
+Dump files (.dmp)
+
+Can be restored using import utilities
+
+Tools Used
+
+1. Export (exp) – old utility
+
+2. Data Pump (expdp) – modern and faster --- Export data pump----Backup
+
+3. Import DataPump(IMPDP)---restore
+
+We can take backup of following:
+
+1. Full Backup
+
+2. Tablespace Backup
+
+3. Schema Backup
+
+4. Table Backup
+
+5. Specific ROW
+
+6. Specific Department
+
+We can take backup with the help of :
+
+1. SCN Number
+
+2. Network link(db link)
+
+3. Timestamp
+
+Steps to take backup:
+
+1. Create a physical Directory
+
+**`root: mkdir -p /u02/expdp_bkp`**
+
+a. Give Ownership and permission:
+
+**`chown oracle:oinstall /u02`**
+
+**`chmod -R 775 /u02`**
+
+2. Create Logical directory:
+
+**`SQL> create directory directory name as '/u02/expdp_bkp';`**
+
+**`SQL> create or replace directory directory name as'/u02/expdp_bkp';`**
+
+**`SQL > create directory sha as '/u02/expdp';`**
+
+Give permissions to this : 
+
+**`SQL > grant read , write on directory sha to system/public/specific user/scott`**
+
+Here, public user, scott user or hr user will not take full backup until and unless we grant permissions to them.
+
+3. Take Backup : 
+
+**`$ . oraenv`**
+
+**`$ prod`**
+
+**`expdp user/password directory=directory name dumpfile=dumpfile name.dmp(full_prod.dmp) logfile=full_prod.log full=y or tablespaces=users or table=scott.emp schemas=HR`**
+
+To know different parameters:
+
+**`$expdp help=y`**
+
+**`$impdp help=y`**
+
+backup stores in dumpfile and in physical directory /u02/expdp_bkp.
+
+Use of Dumpfile:
+
+A dump file is the actual backup file created during logical backup.
+
+It contains:
+Table data
+Indexes
+Procedures, functions
+Users, roles (metadata)
+
+📌 In short:
+➡️ This file is used to restore or import the database
+
+✔️ Without the dump file, you cannot recover data
+
+2. Log File (.log) – 
+
+👉 A log file is a report of the backup process
+
+It contains:
+Status (success or failure)
+Exported objects details
+Errors and warnings
+Number of records processed
+
+📌 In short:
+➡️ This file is used for monitoring and troubleshooting
+
+✔️ It helps DBA understand what happened during backup
+
+Scenario: While taking logical backup , if the load on databases increases and suddenly, it is requested to stop taking the backup. Then, there is a view to know the jobname and with the help of that job name we can stop taking the backup and restart the backup where it was stopped previously.
+
+**`View: dba_datapumps_jobs`**
+
+To know the directories:
+
+**`View : dba_directories`**
+
+The user who is having access of taking logical backup is able to take the backup. For that we have to grant the user with the help of following.
+
+**`grant datapump_exp_database to abc;`**
+
+**`grant datapump_imp_database to abc;`**
+
+
+
+ 
+
+
+
+
+
+
+
+
 # Terminal 1:
 
 
