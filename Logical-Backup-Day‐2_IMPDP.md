@@ -121,6 +121,7 @@ then we will get **Export** terminal:
 
 If we want to start it again then we have to follow the above process similarly.
 
+**`EXPORT > start`**
 
 
 
