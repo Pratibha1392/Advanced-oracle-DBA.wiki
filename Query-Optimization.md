@@ -94,6 +94,54 @@ Cost:
 
 Plan Generator: best on above 3 factors plan generator gives best plan to execute the query.
 
+after doing this still optimizer performs low.
+
+Who influences optimizer(Misguided):
+
+1. statistics(Data) calculation : optimizer is not aware how much data is currently available and due to this it gives bad plans.
+
+2. Init parameters : sga,pga,shared pool ,DB cache
+
+Init parameters are the one who control optimizer behavior
+
+* Optimizer mode
+
+* cursor sharing
+
+* Optimizer dynamic sampling
+
+* Optimizer Features enable
+
+* Optimizer Index Caching
+
+* Optimizer Index Adj
+
+* Db file multiblock read count
+
+* Star Transformation Enabled
+
+* Optimizer use pending statistics
+
+* Optimizer use sql plan baseline
+
+3. Plan management:
+
+4. Hints:
+
+5. SQL Profiles:
+
+6. Sessions and Users
+
+* Introduction to Optimizer statistics: Information to related topic/area-- related to database or database related objects like tables, indexes, synonyms etc.
+
+
+
+
+
+
+
+
+
 
 
 
