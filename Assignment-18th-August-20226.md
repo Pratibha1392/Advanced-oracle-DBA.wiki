@@ -23,18 +23,26 @@ Here, create table grant is not given. Hence, with sys dba we will grant create 
 
 Now connect as sys:
 
+<img width="322" height="63" alt="cretae session sha_admin" src="https://github.com/user-attachments/assets/50bae727-e2b1-4284-bfe0-8268c0a94a17" />
 
 
 5. Grant create session permission to SHA_admin:
+
+<img width="368" height="98" alt="Screenshot 2026-08-18 161306" src="https://github.com/user-attachments/assets/9245aa5a-d18d-4711-b94b-3984d7196cdd" />
 
 6.Connect to ISM_admin and generate grant command:
 
 Connect to ISM_admin as the owner of the object is ISM_admin. We can do it with sys user as well but here we considered ISM_admin is our main schema.
 
+<img width="950" height="274" alt="image" src="https://github.com/user-attachments/assets/e9f0e62b-2d08-4f21-b6ed-6be25dbd231f" />
+
+<img width="953" height="358" alt="image" src="https://github.com/user-attachments/assets/5a7a1491-2508-410c-8cca-e87e8b1340fc" />
+
+
 7. Now execute  the script:
 
 
-
+<img width="956" height="334" alt="image" src="https://github.com/user-attachments/assets/16c6902a-4d6f-44a1-b7f8-96e420e2c8c2" />
 
 
 
