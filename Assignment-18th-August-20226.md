@@ -27,6 +27,13 @@ Now connect as sys:
 
 5. Grant create session permission to SHA_admin:
 
+6.Connect to ISM_admin and generate grant command:
+
+Connect to ISM_admin as the owner of the object is ISM_admin. We can do it with sys user as well but here we considered ISM_admin is our main schema.
+
+7. Now execute  the script:
+
+
 
 
 
