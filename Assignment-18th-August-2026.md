@@ -67,6 +67,15 @@ Give login permission:
 
 <img width="959" height="352" alt="image" src="https://github.com/user-attachments/assets/d24eb9fd-ed16-45cc-96b3-ec0e1816ad18" />
 
+10. Use SPOOL to generate the GRANT statements:
+
+<img width="942" height="293" alt="image" src="https://github.com/user-attachments/assets/26371188-cb34-4561-b343-d24816d9abbb" />
+
+<img width="932" height="298" alt="image" src="https://github.com/user-attachments/assets/04cf5e8e-f7bb-49f1-bc77-bdbe68b815a7" />
+
+11. Execute the spool file:
+
+<img width="954" height="280" alt="image" src="https://github.com/user-attachments/assets/ed12bb09-662b-44a2-a4c4-cd2d78684638" />
 
 
 
@@ -79,19 +88,10 @@ Give login permission:
 
 
 
-6.Connect to ISM_admin and generate grant command:
-
-Connect to ISM_admin as the owner of the object is ISM_admin. We can do it with sys user as well but here we considered ISM_admin is our main schema.
-
-<img width="950" height="274" alt="image" src="https://github.com/user-attachments/assets/e9f0e62b-2d08-4f21-b6ed-6be25dbd231f" />
-
-<img width="953" height="358" alt="image" src="https://github.com/user-attachments/assets/5a7a1491-2508-410c-8cca-e87e8b1340fc" />
 
 
-7. Now execute  the script:
 
 
-<img width="956" height="334" alt="image" src="https://github.com/user-attachments/assets/16c6902a-4d6f-44a1-b7f8-96e420e2c8c2" />
 
 
 
